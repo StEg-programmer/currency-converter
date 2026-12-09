@@ -90,6 +90,11 @@ public class BnmRateProvider implements ExchangeRateProvider {
         }
 
         int status = response.statusCode();
+        String body = response.body();
+        if (status == 404 && (body == null || body.isBlank())) {
+            return ProviderFetchResult.noData(
+                    "На дату " + formattedDate + " курсы BNM не опубликованы.");
+        }
         if (status != 200) {
             return ProviderFetchResult.failure(
                     ProviderFetchResult.FailureKind.HTTP_ERROR,
@@ -97,7 +102,7 @@ public class BnmRateProvider implements ExchangeRateProvider {
         }
 
         try {
-            Optional<RateSnapshot> parsed = parser.parse(response.body(), clock.instant());
+            Optional<RateSnapshot> parsed = parser.parse(body, clock.instant());
             return parsed
                     .map(ProviderFetchResult::success)
                     .orElseGet(() -> ProviderFetchResult.noData(
