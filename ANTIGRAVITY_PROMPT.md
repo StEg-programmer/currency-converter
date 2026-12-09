@@ -1,0 +1,5 @@
+# First prompt (implementation branch)
+Read AGENTS.md, .specify/memory/constitution.md and every Markdown file under specs/001-currency-converter. Implement T01–T10 only, using Java 21, JavaFX and Maven. Inspect the live BNM XML contract if possible and document any unverified assumptions. Build and run the GUI where the environment supports it; do not claim success if execution is unavailable. Record actual errors and corrections, update task status and README. Do not implement the separate test phase yet. Do not commit, push or merge. At the end provide a summary of changes, commands, actual results and outstanding issues.
+
+# Second prompt (test branch after implementation PR)
+Read the specifications and current implementation. Execute T11–T16. Write deterministic offline unit tests, run mvn clean test, correct genuine defects, update README and REPORT.md using actual evidence. Ask the user for any missing model name or manual observations rather than fabricating. Do not commit, push or merge.
