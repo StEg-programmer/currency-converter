@@ -1,13 +1,13 @@
 # Ordered implementation tasks
 ## Implementation branch only
 - [ ] T01 Verify BNM endpoint and XML schema; record actual observations and dependency choices.
-- [ ] T02 Initialize Maven Java 21 / JavaFX project, package layout, .gitignore; verify compile.
+- [ ] T02 Initialize Maven Java 21 / JavaFX project, package layout, append to existing .gitignore (without overwriting); verify compile.
 - [ ] T03 Implement immutable models and AmountValidator.
 - [ ] T04 Implement ConversionService with nominal normalization and BigDecimal.
 - [ ] T05 Implement secure XML parser and HTTP provider with bounded timeouts.
 - [ ] T06 Implement persistent validated JSON cache, atomic replacement, graceful I/O failure.
 - [ ] T07 Implement rate orchestration, backward lookup, cache offer and error states.
-- [ ] T08 Implement JavaFX GUI, asynchronous loading, validation, selectors, conversion, refresh, date/source/status and explicit cache acceptance.
+- [ ] T08 Implement JavaFX GUI (Russian UI, CSS styling), asynchronous loading, validation, selectors (`MDL` first, sorted by ISO code, showing name if present), Swap button, conversion, refresh, `dd.MM.yyyy` date/source/status and explicit cache acceptance button «Использовать сохранённый курс».
 - [ ] T09 Run application and verify online/manual scenarios, offline with and without cache, restart, invalid input, identical currencies. Record actual outcomes and failures; mark tasks only when done.
 - [ ] T10 Update README with actual run instructions; summarize changes. STOP before test branch; user creates PR.
 ## Tests branch only (after implementation PR)
