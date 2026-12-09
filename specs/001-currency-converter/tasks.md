@@ -11,9 +11,9 @@
 - [x] T09 Run application and verify online/manual scenarios, offline with and without cache, restart, invalid input, identical currencies. Record actual outcomes and failures; mark tasks only when done.
 - [x] T10 Update README with actual run instructions; summarize changes. STOP before test branch; user creates PR.
 ## Tests branch only (after implementation PR)
-- [ ] T11 Parser tests: valid fixture, nominal, empty response, malformed XML, invalid values, duplicate code, external entity rejection.
-- [ ] T12 Conversion tests: forward, reverse, cross, same currency, nominal, rounding, unknown currency.
-- [ ] T13 Validator tests: positive integer/decimal, comma, zero, negative, blank, letters, NaN, infinity, mixed separators.
-- [ ] T14 Orchestration tests with fake provider and fixed Clock: current date, holiday fallback, timeout, malformed response, no cache, cached fallback, lookup exhaustion, unchanged cache on failure.
-- [ ] T15 Cache tests with temporary directory: round-trip and new instance reload, corrupted cache, no overwrite on failure.
-- [ ] T16 Run `mvn clean test`; fix genuine issues and record actual agent model, errors, manual interventions and verification in REPORT.md; update README. STOP for final PR.
+- [x] T11 Parser tests: valid fixture, nominal, empty response, malformed XML, invalid values, duplicate code, external entity rejection.
+- [x] T12 Conversion tests: forward, reverse, cross, same currency, nominal, rounding, unknown currency.
+- [x] T13 Validator tests: positive integer/decimal, comma, zero, negative, blank, letters, NaN, infinity, mixed separators.
+- [x] T14 Orchestration tests with fake provider and fixed Clock: current date, holiday fallback, timeout, malformed response, no cache, cached fallback, lookup exhaustion, unchanged cache on failure.
+- [x] T15 Cache tests with temporary directory: round-trip and new instance reload, corrupted cache, no overwrite on failure.
+- [x] T16 Run `mvn clean test`; fix genuine issues and record actual agent model, errors, manual interventions and verification in REPORT.md; update README. STOP for final PR.
